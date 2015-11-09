@@ -14,7 +14,7 @@ Once the `Red Phone` button is pressed the app will use Twilio to connect to a H
 
 During the connect and for the duration of the connection the user can place the application in the background (e.g. press the home button and swipe to another application).  If this happens iOS treats the application as a long-running background task with `Infinite` time.  To uncover this behavior I modified the Twilio iOS client example so all `TCDevice` and `TCConnection` delegate methods were implemented and included a debugging statement in each which displayed the current state and `BackgroundTimeRemaining`.
 
-In the console output below the `TCConnection -> connectionDidDisconnect:` delegate method is called with a state of `Background` and `BackgroundTimeRemaining` of `Infinite`.
+In the console output below the `TCConnection -> connectionDidDisconnect:` delegate method is called with a state of `Background` and `BackgroundTimeRemaining` of `Infinite`:
 
     2015-11-09 09:54:02.657 LongRunningTaskVOIPExample[223:22019] -[AppDelegate application:didFinishLaunchingWithOptions:]
     2015-11-09 09:54:08.479 LongRunningTaskVOIPExample[223:22019] -[AppDelegate applicationDidBecomeActive:]
@@ -31,3 +31,5 @@ In the console output below the `TCConnection -> connectionDidDisconnect:` deleg
     2015-11-09 09:54:36.721 LongRunningTaskVOIPExample[223:22138] 09:54:36.721 ERROR:     [0x28c4000] AVAudioSessionUtilities.h:124: GetProperty_DefaultToZero: AudioSessionGetProperty ('cilt') failed with error: '!siz'
     2015-11-09 10:00:15.456 LongRunningTaskVOIPExample[223:22019] -[AppDelegate applicationWillEnterForeground:]
     2015-11-09 10:00:16.305 LongRunningTaskVOIPExample[223:22019] -[AppDelegate applicationDidBecomeActive:]
+
+**NOTE**: The two errors in the console output are artifacts from the Twilio example that I was not able to correct.  For the purposes of this example they can be ignored.
