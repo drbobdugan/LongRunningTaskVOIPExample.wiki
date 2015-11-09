@@ -30,4 +30,4 @@ In the console output below the `TCConnection -> connectionDidDisconnect:` deleg
     2015-11-09 09:54:36.719 LongRunningTaskVOIPExample[223:22138] 09:54:36.718 ERROR:     [0x28c4000] AVAudioSessionUtilities.h:111: GetProperty: AudioSessionGetProperty ('cilt') failed with error: '!siz'
     2015-11-09 09:54:36.721 LongRunningTaskVOIPExample[223:22138] 09:54:36.721 ERROR:     [0x28c4000] AVAudioSessionUtilities.h:124: GetProperty_DefaultToZero: AudioSessionGetProperty ('cilt') failed with error: '!siz'
     2015-11-09 10:00:15.456 LongRunningTaskVOIPExample[223:22019] -[AppDelegate applicationWillEnterForeground:]
-2015-11-09 10:00:16.305 LongRunningTaskVOIPExample[223:22019] -[AppDelegate applicationDidBecomeActive:]
+    2015-11-09 10:00:16.305 LongRunningTaskVOIPExample[223:22019] -[AppDelegate applicationDidBecomeActive:]
