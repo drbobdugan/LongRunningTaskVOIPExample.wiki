@@ -1,6 +1,6 @@
 ## LongRunningTaskRecordVOIPExample
 
-A minimized project that demonstrates how create a long running iOS background task using VOIP.  The bulk of the project is a minimally modified version a [Twilio iOS Tutorial](https://www.twilio.com/docs/quickstart/php/ios-client).  Comments were added, delegate methods for `TCDevice` and `TCConnection` were added, and code to detect when app was in the background was added.
+A minimized project that demonstrates how create a long running iOS background task using VOIP.  The bulk of the project is a minimally modified version of a [Twilio iOS Tutorial](https://www.twilio.com/docs/quickstart/php/ios-client).  Comments were added, delegate methods for `TCDevice` and `TCConnection` were added, and code to detect when app was in the background was added.
 
 The project can be run from xcode (lots of good debugging feedback) or standalone. After downloading, building, and running the project you will see a simple UI:
 
